@@ -1,0 +1,20 @@
+# === Stage 1: Foundation ===
+python-dotenv>=1.0.1,<2.0.0
+pytest>=8.0.0,<10.0.0
+
+# === Stage 2: Windows Integration & Diagnostics ===
+psutil>=6.0.0,<8.0.0
+
+# === Stage 3: AI Brain (Official Google Gen AI SDK) ===
+google-genai>=1.0.0,<2.0.0
+
+# === Stage 4: Voice Engine (STT / TTS / Offline Wake Word) ===
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+edge-tts>=7.0.0
+vosk>=0.3.45
+sounddevice>=0.5.0
+numpy>=1.26.0
+
+# === Stage 5 & 6: PySide6 Desktop Interfaces ===
+PySide6>=6.7.0,<7.0.0
